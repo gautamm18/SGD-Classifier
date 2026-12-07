@@ -213,6 +213,7 @@ plt.show()
 
 ## Output:
 ![prediction of iris species using SGD Classifier](sam.png)
+<img width="1714" height="572" alt="image" src="https://github.com/user-attachments/assets/6f98db64-c7a4-4f53-9274-4810914d2781" />
 
 
 ## Result:
